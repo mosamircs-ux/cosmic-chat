@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Chat",
+  "description": "A premium secure instant messaging platform featuring group chats, stories, direct calls, connection requests, and block features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
